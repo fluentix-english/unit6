@@ -1,5 +1,5 @@
 /* Top Goal 3 Unit 6 menu - offline cache */
-const CACHE = 'u6-menu-v1';
+const CACHE = 'u6-menu-v2';
 const ASSETS = [
   './',
   './index.html',
